@@ -1,3 +1,6 @@
+## What is vagrant ?
+
+Vagrant is a very useful tool enabling developers to create and duplicate environments thanks to a configuration file based on a ruby syntax. Vagrant environments are basically virtual machines running 
 Le vagrantfile : syntaxe ruby, a la manière d’un dockerfile ou d’un makefile, contient des instructions pour créer une ou plusieurs machines
 
 Environnement vagrant : tout emplacement du filesystem est considéré comme environnement vagrant dès l’instant où il s’y trouve un vf
@@ -23,3 +26,5 @@ Un helper s’affiche lorsque l’on ne donne aucun argument à la commande vagr
 Networking :
 
 Par défaut, vagrant créé une interface NAT sur les VMs. Celle-ci sert au provisionning (sans NAT, impossible de ssh sur la vm et de la configurer de façon automatisée)
+
+http://daemonforums.org/showthread.php?t=8785
