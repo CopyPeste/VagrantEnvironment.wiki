@@ -1,4 +1,4 @@
-#####This wiki aims to help CopyPeste developers and third-part contributors to use the provided testing environment.  
+##### _This wiki aims to help CopyPeste developers and third-part contributors to use the provided testing environment._
   
   
 
@@ -11,7 +11,6 @@
 
 ***
 
-
 # \<TL;DR\>
 #####Very first use:
 Run setup_env.sh. During its execution it may prompt you to enter your root password : DO NOT WORRY :) The VM is configured to have a synced folder using NFS protocol instead of Rsync, that is the reason why it may ask you for a password.
@@ -20,23 +19,19 @@ You can now use the virtual machine, run it from CLI with vagrant or directly fr
 # \</TL;DR\>
 
 ***
-
-### ### 1. Vagrant
-1. 1. What's Vagrant?
-1. 2. Quick HowTo
-1. 3. Memento
+## Summary:
+1. Vagrant
+  1. What's Vagrant?
+  2. Quick HowTo
+  3. Memento
 2. Virtual Box
-2. 1. What's Virtual Box?
-2. 2. Quick HowTo
-2. 3. Memento
+  1. What's Virtual Box?
+  2. Quick HowTo
+  3. Memento
 3. CopyPeste's specific needs
-3. 1. Hardware
-3. 2. Software
-
-Common commands
-1. 1. 1. 1. 1. test
-Troobleshoot:
-
-
-Misc
-***
+  1. Hardware
+  2. Software
+4. TroobleShoot
+  1. Host related issues
+  2. Guest related issues
+  3. Undetermined
