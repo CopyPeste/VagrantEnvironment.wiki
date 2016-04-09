@@ -1,7 +1,3 @@
-V
-
-Prerequis à l’utilisation : vagrant + virtualbox
-
 Le vagrantfile : syntaxe ruby, a la manière d’un dockerfile ou d’un makefile, contient des instructions pour créer une ou plusieurs machines
 
 Environnement vagrant : tout emplacement du filesystem est considéré comme environnement vagrant dès l’instant où il s’y trouve un vf
