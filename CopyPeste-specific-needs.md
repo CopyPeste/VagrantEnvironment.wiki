@@ -2,7 +2,7 @@
 INTRODUCTION:
 -------------
 
-	CopyPeste est un logiciel capable de rassembler divers outils de recherche
+CopyPeste est un logiciel capable de rassembler divers outils de recherche
 permettant aux utilisateurs d’OpenBSD d’analyser les fichiers présents dans un
 système appelé l’arbre des ports. Ce système est un dossier contenant l’ensemble
 des sources des projets fonctionnant sur OpenBSD. Le but de ces analyses est de
@@ -11,22 +11,22 @@ fois la même version d’une même bibliothèque. Nos résultats sont ensuite
 transmis aux développeurs responsables de la maintenance de l’arbre des ports
 pour qu’ils puissent en permanence améliorer le système.
 
-	OpenBSD étant entièrement développé par des passionnés, nous avons souhaité que
+OpenBSD étant entièrement développé par des passionnés, nous avons souhaité que
 le développement de CopyPeste reste dans la même optique de contribution. Pour
 ce faire, notre projet est totalement open source et est développé de manière
 modulaire afin que n’importe quel développeur puisse créer et ajouter facilement
 son travail.
 
-	CopyPeste a pour vocation de devenir l'outil incontournable dans l'amélioration
+CopyPeste a pour vocation de devenir l'outil incontournable dans l'amélioration
 des codes sources contenus dans l'arbre des ports.
 
 
 PREREQUIS:
 ----------
 
-	Afin de pouvoir executer l'utilitaire et de profiter pleinement de ses
+Afin de pouvoir executer l'utilitaire et de profiter pleinement de ses
 performances, une certaine configuration est requise.
-	Il faut donc que l'environnement d'execution respecte les conditions
+Il faut donc que l'environnement d'execution respecte les conditions
 materielles suivantes :
 	   * un processeur quadcore cadencé à 2.30GHz
 	   * au minimum 4Go de RAM
