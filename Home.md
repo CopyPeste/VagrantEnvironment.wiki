@@ -19,19 +19,17 @@ You can now use the virtual machine, run it from CLI with vagrant or directly fr
 # \</TL;DR\>
 
 ***
-## Summary:
-1. Vagrant
-  1. What's Vagrant?
-  2. Quick HowTo
-  3. Memento
-2. Virtual Box
-  1. What's Virtual Box?
-  2. Quick HowTo
-  3. Memento
-3. CopyPeste's specific needs
-  1. Hardware
-  2. Software
-4. TroobleShoot
-  1. Host related issues
-  2. Guest related issues
-  3. Undetermined
+_## Summary:_
+_1. Vagrant_
+  _1. What's Vagrant?_
+  _2. Memento_
+_2. Virtual Box_
+  _1. What's Virtual Box?_
+  _2. Memento_
+_3. CopyPeste's specific needs_
+  _1. Hardware_
+  _2. Software_
+_4. TroobleShoot_
+  _1. Host related issues_ (in progress)
+  _2. Guest related issues_ (in progress)
+  _3. Undetermined_ (in progress)
