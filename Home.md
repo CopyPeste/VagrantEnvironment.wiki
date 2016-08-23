@@ -13,7 +13,7 @@
 
 # \<TL;DR\>
 #####Very first use:
-Run setup_env.sh. During its execution it may prompt you to enter your root password : DO NOT WORRY :) The VM is configured to have a synced folder using NFS protocol instead of Rsync, that is the reason why it may ask you for a password.
+Make sure you have successfully installed Vagrant and Virtual Box. Then run setup_env.sh. During its execution it may prompt you to enter your root password : DO NOT WORRY :) The VM is configured to have a synced folder using NFS protocol instead of Rsync, that is the reason why it may ask you for a password.
 #####And then?:
 You can now use the virtual machine, run it from CLI with vagrant or directly from virtualbox. Vagrant command and options are quite easy to use and remember. Just run "vagrant" or "vagrant --help" to get hints (Vagrant is VERY talkative).  
 # \</TL;DR\>
