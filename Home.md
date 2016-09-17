@@ -17,17 +17,3 @@ Make sure you have successfully installed Vagrant and Virtual Box. Then run setu
 You can now use the virtual machine, run it from CLI with vagrant or directly from virtualbox. Vagrant command and options are quite easy to use and remember. Just run "vagrant" or "vagrant --help" to get hints (Vagrant is VERY talkative).  
 
 ***
-_## Summary:_
-_1. Vagrant_
-  _1. What's Vagrant?_
-  _2. Memento_
-_2. Virtual Box_
-  _1. What's Virtual Box?_
-  _2. Memento_
-_3. CopyPeste's specific needs_
-  _1. Hardware_
-  _2. Software_
-_4. TroobleShoot_
-  _1. Host related issues_ (in progress)
-  _2. Guest related issues_ (in progress)
-  _3. Undetermined_ (in progress)
