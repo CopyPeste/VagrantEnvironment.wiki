@@ -1,9 +1,5 @@
-1. Vagrant
-  1. What's Vagrant?
-  2. Memento
-2. Virtual Box
-  1. What's Virtual Box?
-  2. Memento
+1. Vagrant memento
+2. Virtual Box memento
 3. CopyPeste's specific needs
   1. Hardware
   2. Software
