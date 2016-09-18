@@ -1,6 +1,5 @@
 
 ## INTRODUCTION:
-## -------------
 
 CopyPeste is a complete and modular software allowing OpenBSD users to do some 
 research and analyze the Ports collection. The purpose of this research is to find
@@ -12,7 +11,6 @@ As OpenBSD is developed by fans, we wanted CopyPeste to be completely open sourc
 and modular in order to become a major tool for OpenBSD developers.
 
 ## PREREQUISITES:
-## ----------
 
 ### Hardware :
 	   * a quadcore processor (2.30GHz)
