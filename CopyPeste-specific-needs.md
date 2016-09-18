@@ -11,6 +11,8 @@ As OpenBSD is developed by fans, we wanted CopyPeste to be completely open sourc
 and modular in order to become a major tool for OpenBSD developers.
 
 
+***
+
 
 ## PREREQUISITES:
 
