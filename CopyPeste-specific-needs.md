@@ -10,6 +10,8 @@ of the Ports collection maintenance so that they could improve the system.
 As OpenBSD is developed by fans, we wanted CopyPeste to be completely open source
 and modular in order to become a major tool for OpenBSD developers.
 
+
+
 ## PREREQUISITES:
 
 ### Hardware :
