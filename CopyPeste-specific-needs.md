@@ -1,49 +1,26 @@
 
-INTRODUCTION:
--------------
+## INTRODUCTION:
+## -------------
 
-CopyPeste est un logiciel capable de rassembler divers outils de recherche
-permettant aux utilisateurs d’OpenBSD d’analyser les fichiers présents dans un
-système appelé l’arbre des ports. Ce système est un dossier contenant l’ensemble
-des sources des projets fonctionnant sur OpenBSD. Le but de ces analyses est de
-rechercher des anomalies comme, par exemple, des fichiers dupliqués ou plusieurs
-fois la même version d’une même bibliothèque. Nos résultats sont ensuite
-transmis aux développeurs responsables de la maintenance de l’arbre des ports
-pour qu’ils puissent en permanence améliorer le système.
+CopyPeste is a complete and modular software allowing OpenBSD users to do some 
+research and analyze the Ports collection. The purpose of this research is to find
+malfunctions like code duplication or multiple copies of a library within the sources
+of the collection. The results are supposed to be forwarded to the developers in charge
+of the Ports collection maintenance so that they could improve the system.
 
-OpenBSD étant entièrement développé par des passionnés, nous avons souhaité que
-le développement de CopyPeste reste dans la même optique de contribution. Pour
-ce faire, notre projet est totalement open source et est développé de manière
-modulaire afin que n’importe quel développeur puisse créer et ajouter facilement
-son travail.
+As OpenBSD is developed by fans, we wanted CopyPeste to be completely open source
+and modular in order to become a major tool for OpenBSD developers.
 
-CopyPeste a pour vocation de devenir l'outil incontournable dans l'amélioration
-des codes sources contenus dans l'arbre des ports.
+## PREREQUISITES:
+## ----------
 
+### Hardware :
+	   * a quadcore processor (2.30GHz)
+	   * 4Go RAM
+	   * at least 90Go of free disk space (for the Ports Colletion)
 
-PREREQUIS:
-----------
-
-Afin de pouvoir executer l'utilitaire et de profiter pleinement de ses
-performances, une certaine configuration est requise.
-Il faut donc que l'environnement d'execution respecte les conditions
-materielles suivantes :
-	   * un processeur quadcore cadencé à 2.30GHz
-	   * au minimum 4Go de RAM
-	   * au minimum 90Go d'espace disque libre (à réserver à l'arbre des ports
-d'OpenBSD)
-
-	Compte tenu des conditions de développement et de tests, il n'est pas garanti
-que le programme soit stable sur une architecture autre que x86_64. Cependant,
-dans la théorie, CopyPeste devrait aussi être opérationnel sur un environnement
-x86.
-
-	Au niveau logiciel, il faut :
-	   * un système d'exploitation OpenBSD (que vous pouvez acquerir à cette
-adresse : http://www.openbsd.org/ftp.html). La version actuelle du projet est
-développée et testée sur la version 5.8, mais serait compatible avec la 5.7 et
-la 5.9 (sera prochainement testée).
+### Software:
+	   * the latest stable OpenBSD (5.8 -> 6)
 	   * ruby 2.2
 	   * mongodb
-	   * une partition de 90Go montée sur /usr (emplacement historiquement réservé
-à l'arbre des ports)
+	   * a 90Go partition mounted to /usr (location historically reserved for the Ports Colletion)
