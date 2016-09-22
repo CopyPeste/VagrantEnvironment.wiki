@@ -2,4 +2,3 @@ Virtual box is a virtualizer. You can use any virtualizer you want with vagrant 
 
 Link to the manual : https://www.virtualbox.org/wiki/Downloads#manual
 
-[in progress]
