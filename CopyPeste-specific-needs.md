@@ -10,6 +10,11 @@ of the Ports collection maintenance so that they could improve the system.
 As OpenBSD is developed by fans, we wanted CopyPeste to be completely open source
 and modular in order to become a major tool for OpenBSD developers.
 
+The reason why this repo exists is that we would like to allow anyone interested in
+contributing to CopyPeste to be able to test and execute the project even if they don't
+have any OpenBSD installed. Thus, we provide a virtual environment ready to be used with
+CopyPeste.
+
 
 ***
 
